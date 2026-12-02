@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "N0v4 CTF 2026"
+date:   2026-12-02 08:12:10 -0400
+author: uzi
+tags: [CTF]
+---
+
+- [Web Challenges](/n0v4-ctf-2026-web/)
